@@ -16,8 +16,8 @@ An AI-powered system that transforms meeting recordings into structured, profess
 
 1. Clone the repository:
 \`\`\`bash
-git clone <repository-url>
-cd meeting-minutes-generator
+git clone https://github.com/LuckyKrishnani/Automated-Meeting-Minutes-Generation-ASR-LLMs.git
+cd Automated-Meeting-Minutes-Generation-ASR-LLMs
 \`\`\`
 
 2. Run the Docker setup script:
@@ -56,8 +56,8 @@ docker-compose build --no-cache
 
 1. Clone the repository:
 \`\`\`bash
-git clone <repository-url>
-cd meeting-minutes-generator
+git clone https://github.com/LuckyKrishnani/Automated-Meeting-Minutes-Generation-ASR-LLMs.git
+cd Automated-Meeting-Minutes-Generation-ASR-LLMs
 \`\`\`
 
 2. Install dependencies:
